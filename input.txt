@@ -1,0 +1,12 @@
+Welcome to our company.
+
+Contact:
+john@gmail.com
+support@yahoo.com
+hello@outlook.com
+
+Business:
+info@microsoft.com
+
+Duplicate:
+john@gmail.com
