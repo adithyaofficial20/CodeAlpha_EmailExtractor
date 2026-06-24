@@ -1,0 +1,4 @@
+hello@outlook.com
+info@microsoft.com
+john@gmail.com
+support@yahoo.com
